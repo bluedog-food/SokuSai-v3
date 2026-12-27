@@ -1,0 +1,9 @@
+node_modules/
+.pgdata/
+build/
+.react-router/
+.env
+.env.*
+!.env.example
+test-results/
+playwright-report/

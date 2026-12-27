@@ -1,0 +1,11 @@
+# SITE_ADDRESS に公開するドメインを指定すると、HTTPSの証明書を自動で取得する。
+# CDNを前に置く場合は、CDNのIP範囲を trusted_proxies に指定する。指定しないと、
+# X-Forwarded-For がCDNのIPで上書きされ、全員が同じ利用者として回数制限を受ける。
+{$SITE_ADDRESS:localhost} {
+	encode zstd gzip
+	header Strict-Transport-Security "max-age=31536000"
+	request_body {
+		max_size 64KB
+	}
+	reverse_proxy {$WEB_UPSTREAM:web:3000}
+}

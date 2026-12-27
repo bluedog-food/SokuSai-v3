@@ -1,0 +1,2 @@
+ALTER TABLE "youtube_quota_usage" DROP CONSTRAINT "youtube_quota_usage_bucket";--> statement-breakpoint
+ALTER TABLE "youtube_quota_usage" ADD CONSTRAINT "youtube_quota_usage_bucket" CHECK ("youtube_quota_usage"."bucket" IN ('search', 'registration', 'visibility', 'operator', 'worker'));

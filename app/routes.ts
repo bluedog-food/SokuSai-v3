@@ -1,0 +1,27 @@
+import { index, type RouteConfig, route } from '@react-router/dev/routes';
+
+export default [
+  index('routes/home.tsx'),
+  route('search', 'routes/search.tsx'),
+  route('sky/:skyId', 'routes/sky.tsx'),
+  route('sky/:skyId/card.png', 'routes/sky.card.ts'),
+  route(':at', 'routes/handle.tsx'),
+  route('login', 'routes/login.tsx'),
+  route('home', 'routes/oshi-list.tsx'),
+  route('oshi/new', 'routes/oshi-new.tsx'),
+  route('oshi/:registrationId', 'routes/oshi-settings.tsx'),
+  route('oshi/:registrationId/fold', 'routes/fold.tsx'),
+  route('settings', 'routes/settings.tsx'),
+  route('about-for-creators', 'routes/about-for-creators.tsx'),
+  route('visibility/new', 'routes/visibility-new.tsx'),
+  route('visibility/:requestId', 'routes/visibility.tsx'),
+  route('admin/channels', 'routes/admin-channels.tsx'),
+  route('terms', 'routes/terms.tsx'),
+  route('privacy', 'routes/privacy.tsx'),
+  route('api/auth/callback/google', 'routes/api.auth.ts'),
+  route('api/skies/:skyId', 'routes/api.sky.ts'),
+  route('api/skies/:skyId/mine', 'routes/api.mine.ts'),
+  route('api/registrations/:registrationId/paper', 'routes/api.paper.ts'),
+  route('api/registrations/:registrationId/planes', 'routes/api.planes.ts'),
+  route('lab/sky', 'routes/lab.sky.tsx'),
+] satisfies RouteConfig;

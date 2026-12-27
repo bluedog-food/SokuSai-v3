@@ -1,0 +1,5 @@
+allowBuilds:
+  # postinstall は同梱バイナリ用のシンボリックリンクを作るだけ（17.12.0-beta.19 で確認）
+  '@embedded-postgres/linux-x64': true
+  # 本体は optionalDependencies で入るため、postinstall は不要
+  esbuild: false

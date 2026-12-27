@@ -1,0 +1,62 @@
+{
+  "name": "sokusai",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "react-router dev",
+    "build": "react-router build",
+    "start": "node --env-file-if-exists=.env server/index.ts",
+    "typecheck": "react-router typegen && tsc",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "db:dev": "node scripts/dev-db.ts",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "node --env-file-if-exists=.env scripts/migrate.ts",
+    "start:worker": "node --env-file-if-exists=.env worker/index.ts",
+    "operator": "node --env-file-if-exists=.env scripts/operator.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/noto-sans-jp": "^5.3.2",
+    "@googleapis/youtube": "^42.0.0",
+    "@react-router/express": "~8.5.5",
+    "@react-router/node": "~8.5.5",
+    "better-auth": "~1.7.32",
+    "drizzle-orm": "~0.45.4",
+    "express": "^5.3.0",
+    "isbot": "^5.2.7",
+    "motion": "^15.0.3",
+    "nodemailer": "^11.1.0",
+    "pg": "^8.23.1",
+    "pg-boss": "^12.43.0",
+    "pino": "^10.4.0",
+    "pixi.js": "~8.24.0",
+    "rate-limiter-flexible": "^11.9.0",
+    "react": "~19.3.1",
+    "react-dom": "~19.3.1",
+    "react-router": "~8.5.5",
+    "sharp": "^0.35.6",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@digital-go-jp/tailwind-theme-plugin": "2.0.0",
+    "@playwright/test": "~1.66.1",
+    "@react-router/dev": "~8.5.5",
+    "@tailwindcss/vite": "~4.3.5",
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.19.5",
+    "@types/nodemailer": "^8.0.2",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "drizzle-kit": "~0.31.11",
+    "embedded-postgres": "17.12.0-beta.19",
+    "msw": "^3.0.13",
+    "tailwindcss": "~4.3.5",
+    "typescript": "~7.1.2",
+    "vite": "~8.4.6",
+    "vitest": "~5.1.2"
+  }
+}

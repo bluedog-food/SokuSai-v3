@@ -1,0 +1,14 @@
+**
+!package.json
+!pnpm-lock.yaml
+!pnpm-workspace.yaml
+!react-router.config.ts
+!vite.config.ts
+!tsconfig.json
+!app
+!db
+!domain
+!scripts
+!server
+!worker
+!public

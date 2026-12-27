@@ -1,0 +1,44 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        task: [typecheck, test, e2e]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11.9.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - if: matrix.task != 'e2e'
+        run: pnpm ${{ matrix.task }}
+      - if: matrix.task == 'e2e'
+        run: |
+          pnpm exec playwright install --with-deps chromium-headless-shell
+          pnpm build
+          pnpm test:e2e
+  image:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t sokusai .
+      # 本番用の依存だけで、webとworkerが読み込めることを確かめる
+      - run: |
+          docker run --rm -d --name web -e SOKUSAI_LAB=1 -p 3000:3000 sokusai
+          for i in $(seq 20); do curl -fs localhost:3000/healthz && exit 0; sleep 1; done
+          docker logs web; exit 1
+      - run: |
+          docker run --rm sokusai node worker/index.ts 2>&1 | tee worker.log || true
+          grep -q '環境変数が未設定' worker.log
