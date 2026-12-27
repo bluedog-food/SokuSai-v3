@@ -1,3 +1,4 @@
+<img width="904" height="497" alt="Screenshot from 2026-12-27 12-43-01" src="https://github.com/user-attachments/assets/3248a1ff-e809-415f-ace7-ccd8a6093b59" />
 
 # SokuSai
 
@@ -16,6 +17,8 @@ SokuSai は、推しの健康を願って紙飛行機を折り、飛ばすサー
 
 ## ファンの方ができること
 
+[SokuSai.webm](https://github.com/user-attachments/assets/30118240-0a25-4fd4-a1a9-7f13ab80787f)
+
 1. **推しを登録する**：Googleでログインし、推しのニックネームとYouTubeチャンネルのURLを入力します。
 2. **紙飛行機を折る**：新しい用紙が、推しごとに1日1枚、毎日午前3時に用意されます。
 3. **飛ばす**：紙飛行機は空へ飛んでいき、推しの夜空の星になります。
@@ -23,6 +26,8 @@ SokuSai は、推しの健康を願って紙飛行機を折り、飛ばすサー
 誕生日などの記念日を登録すると、その日は淡い水色の特別な用紙になり、形の違う特別な星が灯ります。登録は翌日から有効になるので、早めの登録がおすすめです。
 
 ## 推しの方に見えるもの
+
+<img width="767" height="530" alt="Screenshot from 2026-12-27 13-03-08" src="https://github.com/user-attachments/assets/6c434b92-b680-40ae-9d55-d76eb30dc802" />
 
 ページを開くと、ファンの想いが星になった夜空を眺められます。登録もログインもいりません。夜空は、トップページの「夜空をさがす」からYouTubeチャンネルのURLで探せます。
 
